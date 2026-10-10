@@ -8,6 +8,12 @@
     "url": "https://github.com/engineerdeep/buildtree-mcp",
     "source": "github"
   },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://buildtree.sh/api/mcp"
+    }
+  ],
   "packages": [
     {
       "registryType": "npm",

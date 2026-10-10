@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "buildtree": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@buildtree/mcp"
+      ]
+    }
+  }
+}

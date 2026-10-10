@@ -1,0 +1,54 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "buildtree",
+  "version": "1.0.0",
+  "description": "Share Android and iOS builds with testers: install links, QR codes and tester feedback from buildtree.",
+  "author": {
+    "name": "buildtree",
+    "email": "hello@buildtree.sh",
+    "url": "https://buildtree.sh"
+  },
+  "homepage": "https://buildtree.sh/docs/chatgpt",
+  "repository": "https://github.com/engineerdeep/buildtree-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mobile",
+    "ios",
+    "android",
+    "apk",
+    "ipa",
+    "testers",
+    "qa",
+    "install link",
+    "qr code",
+    "react native",
+    "expo",
+    "flutter",
+    "app distribution"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "buildtree",
+        "shortDescription": "Share app builds with testers",
+        "longDescription": "buildtree distributes Android (.apk) and iOS (.ipa) builds to testers. Every build gets an install link and a QR code; testers open it on their phone, tap Install, and can send feedback with screenshots from the same page.\n\nWith this plugin, ask for the install link or QR code of any build, find the latest build for an environment or branch, read what testers reported, and mark feedback resolved. Works with Expo, React Native, Flutter and native iOS and Android apps.\n\nUploading builds happens from the buildtree CLI, the dashboard, or a coding agent with the local buildtree MCP server.",
+        "developerName": "buildtree",
+        "category": "Developer Tools",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://buildtree.sh",
+        "privacyPolicyURL": "https://buildtree.sh/privacy",
+        "termsOfServiceURL": "https://buildtree.sh/terms",
+        "defaultPrompt": [
+          "Give me the install link and QR code for the latest Android build on dev",
+          "Share the iOS build from the feature/payments branch with the testers",
+          "What did testers report on the last build?",
+          "Which builds are on staging right now?",
+          "Mark the login bug feedback as resolved"
+        ],
+        "brandColor": "#111111",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

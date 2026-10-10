@@ -1,0 +1,14 @@
+{
+  "name": "buildtree",
+  "version": "1.0.0",
+  "description": "Share Android and iOS builds with testers: install links, QR codes and tester feedback from buildtree.",
+  "author": {
+    "name": "buildtree",
+    "email": "hello@buildtree.sh",
+    "url": "https://buildtree.sh"
+  },
+  "homepage": "https://buildtree.sh/docs/chatgpt",
+  "repository": "https://github.com/engineerdeep/buildtree-mcp",
+  "license": "MIT",
+  "keywords": ["mobile", "ios", "android", "apk", "ipa", "testers", "qa", "qr code", "expo", "react native", "flutter"]
+}

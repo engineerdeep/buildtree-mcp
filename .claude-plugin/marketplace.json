@@ -1,0 +1,15 @@
+{
+  "name": "buildtree",
+  "owner": {
+    "name": "buildtree",
+    "email": "hello@buildtree.sh"
+  },
+  "plugins": [
+    {
+      "name": "buildtree",
+      "source": "./plugin",
+      "description": "Share Android and iOS builds with testers: install links, QR codes and tester feedback from buildtree.",
+      "version": "1.0.0"
+    }
+  ]
+}

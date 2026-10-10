@@ -9,6 +9,10 @@ Works with Expo, React Native, Flutter, and native Android and iOS apps, in Clau
 
 > "Set up buildtree for this app and give me a QR code for an Android build."
 
+## Remote server and ChatGPT plugin
+
+You do not need to install anything to share links and read feedback: buildtree runs this server's read-and-share half at `https://buildtree.sh/api/mcp` (OAuth 2.1). Add it as a custom MCP server in ChatGPT, or `claude mcp add --transport http buildtree https://buildtree.sh/api/mcp`. The same skills ship as a plugin: `codex plugin marketplace add engineerdeep/buildtree-mcp`. Details: https://buildtree.sh/docs/chatgpt. The local server below is for coding agents that also build and upload.
+
 ## Install
 
 **Claude Code**
