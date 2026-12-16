@@ -6,9 +6,21 @@ These steps are for an AI agent installing buildtree for its user.
 
 buildtree needs Node 20 or later. Run `node --version`. If it is older, ask the user to update Node first.
 
+Then download the server once, so its first start is quick:
+
+```bash
+npx -y @buildtree/mcp --help
+```
+
 ## 2. Add the server
 
-Add this entry to the MCP settings file of the client you run in:
+**In Cline:** run this command, then go to step 3. It writes Cline's own settings file, so do not create one in the project folder.
+
+```bash
+cline mcp install buildtree --yes -- npx -y @buildtree/mcp
+```
+
+**In any other client, or when the `cline` command is missing:** add this entry to the MCP settings file of the client you run in. Use the full path of that file, and keep the servers that are already in it.
 
 ```json
 {
