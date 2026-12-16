@@ -68,6 +68,8 @@ args = ["-y", "@buildtree/mcp"]
 tool_timeout_sec = 1800
 ```
 
+**Kiro**, one click: [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=buildtree&config=%7B%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22%40buildtree%2Fmcp%22%5D%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
 **Cursor, Kiro, Windsurf, Gemini CLI, Claude Desktop (JSON)**
 
 ```json
@@ -106,5 +108,7 @@ The first time, your agent opens a browser page where you approve the connection
 - How to share a build with testers: https://buildtree.sh/docs/guides/share-app-with-testers
 - CLI: [`@buildtree/cli`](https://www.npmjs.com/package/@buildtree/cli)
 - Support: hello@buildtree.sh
+- Privacy policy: https://buildtree.sh/privacy
+- Terms of service: https://buildtree.sh/terms
 
 MIT licensed.

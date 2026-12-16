@@ -1,0 +1,33 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "buildtree",
+  "displayName": "buildtree",
+  "version": "1.0.1",
+  "description": "Share Android and iOS builds with testers: build and upload an .apk or .ipa, get an install link and QR code, and read tester feedback.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Set up buildtree for this app and give me a QR code for an Android build",
+    "Give me the install link and QR code for the latest build",
+    "What did testers report on the last build?"
+  ],
+  "author": {
+    "name": "buildtree",
+    "url": "https://buildtree.sh"
+  },
+  "homepage": "https://buildtree.sh/docs/agents",
+  "repository": "https://github.com/engineerdeep/buildtree-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mobile",
+    "ios",
+    "android",
+    "apk",
+    "ipa",
+    "testers",
+    "qr-code",
+    "expo",
+    "react-native",
+    "flutter",
+    "mcp"
+  ]
+}
