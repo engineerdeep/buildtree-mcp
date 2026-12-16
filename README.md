@@ -5,7 +5,7 @@
 
 MCP server for [buildtree](https://buildtree.sh), the fastest way to share Android and iOS builds with testers. Let your AI coding agent set up buildtree for your app, run the build, upload the `.apk` or `.ipa`, and hand you an install link and QR code to share. It can also read the feedback and screenshots testers send back.
 
-Works with Expo, React Native, Flutter, and native Android and iOS apps, in Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor and Windsurf.
+Works with Expo, React Native, Flutter, and native Android and iOS apps, in Claude Code, Claude Desktop, Codex, GitHub Copilot, Gemini CLI, Cursor, pi, opencode, Kiro, Windsurf and any other MCP client.
 
 > "Set up buildtree for this app and give me a QR code for an Android build."
 
@@ -34,6 +34,21 @@ Then run `/mcp`, pick `buildtree`, choose **Authenticate**, and approve in the b
 
 Step-by-step with what to expect at each screen: https://buildtree.sh/docs/chatgpt. The local server below is for coding agents that also build and upload.
 
+## Plugins and extensions
+
+One command adds the local server plus the `share-build` and `triage-feedback` skills:
+
+| Agent | Command |
+|---|---|
+| Claude Code | `/plugin install buildtree --marketplace engineerdeep/buildtree-mcp` |
+| Codex | `codex plugin marketplace add engineerdeep/buildtree-mcp` |
+| GitHub Copilot CLI | `copilot plugin marketplace add engineerdeep/buildtree-mcp`, then `copilot plugin install buildtree@buildtree` |
+| Gemini CLI | `gemini extensions install https://github.com/engineerdeep/buildtree-mcp` |
+| pi | `pi install npm:@buildtree/pi` |
+| Skills only (any agent) | `npx skills add engineerdeep/buildtree-mcp` |
+
+Every other agent, with copy-paste config: https://buildtree.sh/docs/agents
+
 ## Install
 
 **Claude Code**
@@ -53,7 +68,7 @@ args = ["-y", "@buildtree/mcp"]
 tool_timeout_sec = 1800
 ```
 
-**Gemini CLI, Cursor, Windsurf, Claude Desktop (JSON)**
+**Cursor, Kiro, Windsurf, Gemini CLI, Claude Desktop (JSON)**
 
 ```json
 {

@@ -1,5 +1,6 @@
 {
   "name": "buildtree",
+  "description": "buildtree for AI coding agents: share Android and iOS builds with testers.",
   "owner": {
     "name": "buildtree",
     "email": "hello@buildtree.sh"
@@ -9,7 +10,7 @@
       "name": "buildtree",
       "source": "./plugin",
       "description": "Share Android and iOS builds with testers: install links, QR codes and tester feedback from buildtree.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   ]
 }

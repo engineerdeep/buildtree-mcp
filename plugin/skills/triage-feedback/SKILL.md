@@ -26,6 +26,6 @@ Testers send feedback from the install page: a kind (bug, works, suggestion), a 
 
 User: "Anything from QA on the payments branch?"
 
-1. `buildtree_list_builds` with `project: "acme"`, `branch: "feature/payments"` to get the build ids.
-2. `buildtree_list_feedback` with `project: "acme"`, `buildId: <latest id>`, `status: "open"`.
-3. Reply: "3 open items on Acme v2.4.0 (118), feature/payments: 2 bugs (Jo: card form crashes on submit, screenshot; Sam: Apple Pay sheet never appears), 1 suggestion (Lee: show the fee before confirm). Say 'resolve the card form crash' when it is fixed."
+1. `buildtree_list_builds` with `project: "trail-atlas"`, `branch: "feature/payments"` to get the build ids.
+2. `buildtree_list_feedback` with `project: "trail-atlas"`, `buildId: <latest id>`, `status: "open"`.
+3. Reply: "3 open items on Trail Atlas v2.4.0 (118), feature/payments: 2 bugs (Jo: card form crashes on submit, screenshot; Sam: Apple Pay sheet never appears), 1 suggestion (Lee: show the fee before confirm). Say 'resolve the card form crash' when it is fixed."

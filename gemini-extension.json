@@ -1,0 +1,14 @@
+{
+  "name": "buildtree",
+  "version": "1.0.1",
+  "description": "Share Android and iOS builds with testers: install links, QR codes and tester feedback from buildtree.",
+  "mcpServers": {
+    "buildtree": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@buildtree/mcp"
+      ]
+    }
+  }
+}

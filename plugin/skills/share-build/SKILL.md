@@ -29,5 +29,5 @@ buildtree gives every uploaded build an install link and a QR code. Testers open
 
 User: "Send the QA team the latest Android build on staging."
 
-1. `buildtree_get_install_links` with `project: "acme"`, `environment: "staging"`, `platform: "android"`.
-2. Reply: "Acme v2.4.0 (118), Android, staging checkpoint uploaded 2026-10-08. Install link: https://buildtree.sh/install/... Always-latest staging link: https://buildtree.sh/install/folder/acme/staging. Message for the team: ..."
+1. `buildtree_get_install_links` with `project: "trail-atlas"`, `environment: "staging"`, `platform: "android"`.
+2. Reply: "Trail Atlas v2.4.0 (118), Android, staging checkpoint uploaded 2026-10-08. Install link: https://buildtree.sh/install/... Always-latest staging link: https://buildtree.sh/install/folder/trail-atlas/staging. Message for the team: ..."
