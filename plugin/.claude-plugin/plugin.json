@@ -1,6 +1,6 @@
 {
   "name": "buildtree",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Share Android and iOS builds with testers: install links, QR codes and tester feedback from buildtree.",
   "author": {
     "name": "buildtree",

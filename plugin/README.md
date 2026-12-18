@@ -4,7 +4,7 @@ Share Android and iOS builds with testers from your AI agent. buildtree gives ev
 
 ## What it adds
 
-- **The buildtree MCP server.** Ask for the install link or QR code of any build, find the latest build for a branch or environment, read what testers reported, and mark feedback resolved. The local server (`npx -y @buildtree/mcp`) can also detect Expo, React Native or Flutter, run the build and upload the `.apk` or `.ipa`.
+- **The buildtree MCP server.** Ask for the install link or QR code of any build, find the latest build for a branch or environment, and read what testers reported. The local server (`npx -y @buildtree/mcp`) can also detect Expo, React Native or Flutter, run the build and upload the `.apk` or `.ipa`.
 - **Two skills.** `share-build` hands a build to testers. `triage-feedback` reads and sorts tester reports.
 
 ## Setup

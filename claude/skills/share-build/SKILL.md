@@ -22,7 +22,7 @@ buildtree gives every uploaded build an install link and a QR code. Testers open
 
 - Do not create projects or change anything while sharing a build.
 - If no ready build exists for the requested environment or branch, say so and suggest the closest one from `buildtree_list_builds` instead of guessing.
-- Uploading a new build is not something this plugin does. Point the user at the buildtree CLI (`buildtree upload ./app.apk --env dev`), the dashboard, or the local buildtree MCP server in their coding agent.
+- Uploading a new build is not something this plugin does. Point the user at the buildtree CLI (`buildtree upload ./app.apk --env dev`) or the dashboard.
 - Never invent links. Only pass on URLs returned by the tools.
 
 ## Example

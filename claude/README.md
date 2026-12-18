@@ -7,7 +7,7 @@ Share Android and iOS builds with testers from Claude. buildtree gives every bui
 - **The buildtree connector** (`https://buildtree.sh/api/mcp`). Ask for the install link or QR code of any build, find the latest build for a branch or environment, list builds and projects, create a project, read what testers reported, and mark feedback resolved or open again.
 - **Two skills.** `share-build` hands a build to testers. `triage-feedback` reads and sorts tester reports.
 
-This plugin shares builds and reads feedback. Builds are uploaded with the buildtree CLI, the dashboard, or the local server in the main plugin (`../plugin`, `npx -y @buildtree/mcp`).
+This plugin shares builds and reads feedback. Builds are uploaded with the buildtree CLI or the dashboard.
 
 ## Setup
 

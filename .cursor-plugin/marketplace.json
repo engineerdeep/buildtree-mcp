@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Share Android and iOS builds with testers: install links, QR codes and tester feedback from buildtree.",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   "plugins": [
     {
       "name": "buildtree",
       "source": "plugin",
       "description": "Share Android and iOS builds with testers: install links, QR codes and tester feedback from buildtree.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "buildtree",
         "email": "hello@buildtree.sh"

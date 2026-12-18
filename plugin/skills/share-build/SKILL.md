@@ -5,29 +5,38 @@ description: Share a mobile build with testers through buildtree. Use when someo
 
 # Share a build with testers
 
-buildtree gives every uploaded build an install link and a QR code. Testers open the link on their phone and tap Install. Your job is to find the right build and hand back the links in a form the user can forward.
+Find the build the user means and hand back links they can forward. If the build does not exist yet, offer to make and upload it.
 
-## Steps
+## Find the build
 
-1. If the user did not name the app, call `buildtree_list_projects` and use the only project, or ask which one when there are several.
-2. Work out which build they mean:
-   - "latest", "current", "the build on dev" means the environment's checkpoint: call `buildtree_get_install_links` with `project` and `environment`, no `branch`.
-   - A branch or feature name ("the payments branch build") means a pre-merge build: pass `branch` too.
-   - A version number or a specific build: call `buildtree_list_builds` first, pick the matching id, then `buildtree_get_install_links` with `buildId`.
-   - When the user names a platform, pass `platform` so the latest build of that platform is chosen.
-3. Reply with the result. Always give the **pinned link** (installs this exact build), and mention the **folder link** when the user wants testers to always get the newest build for that environment or branch. The QR card renders by itself in hosts that support it; otherwise the QR image URL is in the result.
-4. Offer a short message the user can paste to testers: app name, version, platform, the link, and the note that iPhone testers must register their device on the project's Devices page before an ad hoc build will install.
+1. Get the project slug from `buildtree_list_projects`. Use the only project, or ask which one when there are several.
+2. Call `buildtree_list_builds` for that project, newest first. Only share builds whose status is `ready`.
+   - "latest", "current" or "the build on dev" means the environment's checkpoint: filter by the environment and set branch to `checkpoint`.
+   - A feature or branch name means a pre-merge build: filter by that branch.
+   - A version number: match it in the list.
+3. Call `buildtree_get_install_links` with the build id you picked.
+
+**Android or iOS:** the build list does not name the platform. When the user asks for one platform and you cannot tell which build that is, do not guess. Give the folder link, because it offers each platform's newest build, and say why. If they need a pinned link, ask which version they mean.
+
+## Hand it over
+
+- Give the **pinned link** (always this exact build) and the **folder link** (always the newest build for that environment or branch). Say which is which.
+- Offer a short message for testers: app name, version and link.
+- For iOS, add that an ad hoc build installs only on iPhones already registered on the project's Devices page.
+
+## When there is no build yet
+
+Say what is missing and name the closest build in the list. If the user wants a new one, confirm the build command and the environment with them first, then use `buildtree_build` and `buildtree_upload`. The upload returns the same links. If the app has no buildtree config yet, start with `buildtree_detect_project`.
 
 ## Rules
 
-- Do not create projects or change anything while sharing a build.
-- If no ready build exists for the requested environment or branch, say so and suggest the closest one from `buildtree_list_builds` instead of guessing.
-- Uploading a new build is not something this plugin does. Point the user at the buildtree CLI (`buildtree upload ./app.apk --env dev`), the dashboard, or the local buildtree MCP server in their coding agent.
-- Never invent links. Only pass on URLs returned by the tools.
+- Do not build, upload or create a project unless the user asked for it.
+- Only pass on links the tools returned.
 
 ## Example
 
-User: "Send the QA team the latest Android build on staging."
+User: "Send the QA team the latest build on staging."
 
-1. `buildtree_get_install_links` with `project: "trail-atlas"`, `environment: "staging"`, `platform: "android"`.
-2. Reply: "Trail Atlas v2.4.0 (118), Android, staging checkpoint uploaded 2026-10-08. Install link: https://buildtree.sh/install/... Always-latest staging link: https://buildtree.sh/install/folder/trail-atlas/staging. Message for the team: ..."
+1. `buildtree_list_builds` for `trail-atlas`, environment staging, branch `checkpoint`. The first ready row is v2.4.0 (118).
+2. `buildtree_get_install_links` with that row's id.
+3. Reply: "Trail Atlas v2.4.0 (118) on staging. This exact build: <pinned link>. Always the newest on staging: <folder link>. Message for the team: ..."

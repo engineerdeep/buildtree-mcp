@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "buildtree",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Share Android and iOS builds with testers: install links, QR codes and tester feedback from buildtree.",
   "author": {
     "name": "buildtree",
@@ -31,7 +31,7 @@
       "interface": {
         "displayName": "buildtree",
         "shortDescription": "Share app builds with testers",
-        "longDescription": "buildtree distributes Android (.apk) and iOS (.ipa) builds to testers. Every build gets an install link and a QR code; testers open it on their phone, tap Install, and can send feedback with screenshots from the same page.\n\nWith this plugin, ask for the install link or QR code of any build, find the latest build for an environment or branch, read what testers reported, and mark feedback resolved. Works with Expo, React Native, Flutter and native iOS and Android apps.\n\nUploading builds happens from the buildtree CLI, the dashboard, or a coding agent with the local buildtree MCP server.",
+        "longDescription": "buildtree distributes Android (.apk) and iOS (.ipa) builds to testers. Every build gets an install link and a QR code; testers open it on their phone, tap Install, and can send feedback with screenshots from the same page.\n\nWith this plugin, ask for the install link or QR code of any build, find the latest build for an environment or branch, and read what testers reported. Works with Expo, React Native, Flutter and native iOS and Android apps.\n\nThe local server can also run your build and upload it.",
         "developerName": "buildtree",
         "category": "Developer Tools",
         "capabilities": ["Read", "Write"],
@@ -43,7 +43,7 @@
           "Share the iOS build from the feature/payments branch with the testers",
           "What did testers report on the last build?",
           "Which builds are on staging right now?",
-          "Mark the login bug feedback as resolved"
+          "Build the Android app and share it on dev"
         ],
         "brandColor": "#111111",
         "composerIcon": "./assets/icon.png",
