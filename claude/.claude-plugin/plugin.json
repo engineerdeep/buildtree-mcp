@@ -1,0 +1,32 @@
+{
+  "name": "buildtree",
+  "displayName": "buildtree",
+  "version": "1.0.1",
+  "description": "Share Android and iOS builds with testers: install links, QR codes and tester feedback from buildtree.",
+  "author": {
+    "name": "buildtree",
+    "email": "hello@buildtree.sh",
+    "url": "https://buildtree.sh"
+  },
+  "homepage": "https://buildtree.sh/docs/mcp",
+  "repository": "https://github.com/engineerdeep/buildtree-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mobile",
+    "ios",
+    "android",
+    "apk",
+    "ipa",
+    "testers",
+    "qr-code",
+    "expo",
+    "react-native",
+    "flutter",
+    "mcp"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://buildtree.sh/docs/mcp",
+  "supportUrl": "https://buildtree.sh/docs/troubleshooting",
+  "privacyPolicyUrl": "https://buildtree.sh/privacy",
+  "termsOfServiceUrl": "https://buildtree.sh/terms"
+}

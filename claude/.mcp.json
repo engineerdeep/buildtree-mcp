@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "buildtree": {
+      "type": "http",
+      "url": "https://buildtree.sh/api/mcp"
+    }
+  }
+}
