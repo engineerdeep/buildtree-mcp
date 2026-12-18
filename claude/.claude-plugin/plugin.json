@@ -24,7 +24,7 @@
     "flutter",
     "mcp"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://buildtree.sh/docs/mcp",
   "supportUrl": "https://buildtree.sh/docs/troubleshooting",
   "privacyPolicyUrl": "https://buildtree.sh/privacy",
